@@ -1,0 +1,273 @@
+[
+  {
+    "saveId": "verify_smooth_1797260255050",
+    "name": "TesztHos",
+    "heroClass": "knight",
+    "level": 1,
+    "xp": 0,
+    "gold": 4980,
+    "gachaTickets": 2,
+    "gachaPity": 0,
+    "weaponTier": 1,
+    "hpPotions": 3,
+    "mpPotions": 2,
+    "gearInventory": [
+      {
+        "uid": "gear-start-p-mxneco5q-juiq",
+        "templateId": "wpn_iron",
+        "enhanceLevel": 0
+      }
+    ],
+    "equippedGear": {
+      "weapon": "gear-start-p-mxneco5q-juiq"
+    },
+    "equippedSkills": [
+      "basic_strike",
+      "whirlwind",
+      "holy_mend",
+      "aether_shield"
+    ],
+    "skillLevels": {
+      "basic_strike": 1,
+      "ether_bolt": 1,
+      "whirlwind": 1,
+      "fire_nova": 1,
+      "blood_cleave": 1,
+      "shadow_ambush": 1,
+      "frost_lance": 1,
+      "holy_mend": 1,
+      "aether_shield": 1,
+      "meteor_judgement": 1,
+      "chain_lightning": 1,
+      "frost_prison": 1,
+      "void_nova": 1,
+      "dragon_breath": 1,
+      "holy_smite": 1,
+      "shadow_step": 1,
+      "battle_cry": 1,
+      "arcana_beam": 1,
+      "soul_drain": 1,
+      "earth_shatter": 1,
+      "phoenix_wave": 1,
+      "celestial_judgment": 1
+    },
+    "skillTreeRanks": {},
+    "skillPoints": 3,
+    "kills": {},
+    "claimedQuests": [],
+    "storyChapterIndex": 0,
+    "storyProgress": {
+      "kills": 0,
+      "gathers": 0,
+      "crafts": 0,
+      "summonedBossKills": 0,
+      "dungeonClears": 0,
+      "houseUpgrades": 0
+    },
+    "materials": {},
+    "ownedMounts": [
+      "mnt_horse"
+    ],
+    "activeMountId": "mnt_horse",
+    "mounted": true,
+    "ownedPets": [],
+    "activePetId": null,
+    "housing": {
+      "houseTier": 1,
+      "facilities": {
+        "smithy": 0,
+        "alchemy": 0,
+        "trophy_hall": 0,
+        "aether_well": 0,
+        "beast_stable": 0
+      }
+    },
+    "discoveredZones": [
+      "Éterbérc Menedék (Város)"
+    ],
+    "lastMilestoneLevel": 0,
+    "lastX": 18,
+    "lastZ": 12,
+    "savedAt": 1797260255253
+  },
+  {
+    "saveId": "verify_smooth_1797260237312",
+    "name": "TesztHos",
+    "heroClass": "knight",
+    "level": 1,
+    "xp": 0,
+    "gold": 4980,
+    "gachaTickets": 2,
+    "gachaPity": 0,
+    "weaponTier": 1,
+    "hpPotions": 3,
+    "mpPotions": 2,
+    "gearInventory": [
+      {
+        "uid": "gear-start-p-mxnecah4-3hfy",
+        "templateId": "wpn_iron",
+        "enhanceLevel": 0
+      }
+    ],
+    "equippedGear": {
+      "weapon": "gear-start-p-mxnecah4-3hfy"
+    },
+    "equippedSkills": [
+      "basic_strike",
+      "whirlwind",
+      "holy_mend",
+      "aether_shield"
+    ],
+    "skillLevels": {
+      "basic_strike": 1,
+      "ether_bolt": 1,
+      "whirlwind": 1,
+      "fire_nova": 1,
+      "blood_cleave": 1,
+      "shadow_ambush": 1,
+      "frost_lance": 1,
+      "holy_mend": 1,
+      "aether_shield": 1,
+      "meteor_judgement": 1,
+      "chain_lightning": 1,
+      "frost_prison": 1,
+      "void_nova": 1,
+      "dragon_breath": 1,
+      "holy_smite": 1,
+      "shadow_step": 1,
+      "battle_cry": 1,
+      "arcana_beam": 1,
+      "soul_drain": 1,
+      "earth_shatter": 1,
+      "phoenix_wave": 1,
+      "celestial_judgment": 1
+    },
+    "skillTreeRanks": {},
+    "skillPoints": 3,
+    "kills": {},
+    "claimedQuests": [],
+    "storyChapterIndex": 0,
+    "storyProgress": {
+      "kills": 0,
+      "gathers": 0,
+      "crafts": 0,
+      "summonedBossKills": 0,
+      "dungeonClears": 0,
+      "houseUpgrades": 0
+    },
+    "materials": {},
+    "ownedMounts": [
+      "mnt_horse"
+    ],
+    "activeMountId": "mnt_horse",
+    "mounted": false,
+    "ownedPets": [],
+    "activePetId": null,
+    "housing": {
+      "houseTier": 1,
+      "facilities": {
+        "smithy": 0,
+        "alchemy": 0,
+        "trophy_hall": 0,
+        "aether_well": 0,
+        "beast_stable": 0
+      }
+    },
+    "discoveredZones": [
+      "Éterbérc Menedék (Város)"
+    ],
+    "lastMilestoneLevel": 0,
+    "lastX": 18,
+    "lastZ": 12,
+    "savedAt": 1797260245324
+  },
+  {
+    "saveId": "verify_smooth_1797260210623",
+    "name": "TesztHos",
+    "heroClass": "knight",
+    "level": 1,
+    "xp": 0,
+    "gold": 160,
+    "gachaTickets": 2,
+    "gachaPity": 0,
+    "weaponTier": 1,
+    "hpPotions": 3,
+    "mpPotions": 2,
+    "gearInventory": [
+      {
+        "uid": "gear-start-p-mxnebpvo-7fag",
+        "templateId": "wpn_iron",
+        "enhanceLevel": 0
+      }
+    ],
+    "equippedGear": {
+      "weapon": "gear-start-p-mxnebpvo-7fag"
+    },
+    "equippedSkills": [
+      "basic_strike",
+      "whirlwind",
+      "holy_mend",
+      "aether_shield"
+    ],
+    "skillLevels": {
+      "basic_strike": 1,
+      "ether_bolt": 1,
+      "whirlwind": 1,
+      "fire_nova": 1,
+      "blood_cleave": 1,
+      "shadow_ambush": 1,
+      "frost_lance": 1,
+      "holy_mend": 1,
+      "aether_shield": 1,
+      "meteor_judgement": 1,
+      "chain_lightning": 1,
+      "frost_prison": 1,
+      "void_nova": 1,
+      "dragon_breath": 1,
+      "holy_smite": 1,
+      "shadow_step": 1,
+      "battle_cry": 1,
+      "arcana_beam": 1,
+      "soul_drain": 1,
+      "earth_shatter": 1,
+      "phoenix_wave": 1,
+      "celestial_judgment": 1
+    },
+    "skillTreeRanks": {},
+    "skillPoints": 3,
+    "kills": {},
+    "claimedQuests": [],
+    "storyChapterIndex": 0,
+    "storyProgress": {
+      "kills": 0,
+      "gathers": 0,
+      "crafts": 0,
+      "summonedBossKills": 0,
+      "dungeonClears": 0,
+      "houseUpgrades": 0
+    },
+    "materials": {},
+    "ownedMounts": [],
+    "activeMountId": null,
+    "mounted": false,
+    "ownedPets": [],
+    "activePetId": null,
+    "housing": {
+      "houseTier": 1,
+      "facilities": {
+        "smithy": 0,
+        "alchemy": 0,
+        "trophy_hall": 0,
+        "aether_well": 0,
+        "beast_stable": 0
+      }
+    },
+    "discoveredZones": [
+      "Éterbérc Menedék (Város)"
+    ],
+    "lastMilestoneLevel": 0,
+    "lastX": 18,
+    "lastZ": 12,
+    "savedAt": 1797260218632
+  }
+]

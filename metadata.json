@@ -1,0 +1,6 @@
+{
+  "name": "Cadence",
+  "description": "An iOS-ready daily focus, tasks, and habit companion app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
